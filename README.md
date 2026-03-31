@@ -15,3 +15,14 @@ Several machine learning models were implemented and compared:
   * A baseline model used to capture linear relationships between features and evaluate how well simpler models perform on the dataset.
 * Random Forest
   * An ensemble method explored for its ability to handle complex patterns, reduce overfitting, and assess feature importance.
+
+This project is based on work originally developed in a private repository where I was a contributor.  
+This public version has been recreated and adapted for portfolio purposes, with a focus on showcasing my individual contributions such as:
+## My Contributions
+* Analyzed and documented the Pumpkin Seeds dataset, including feature descriptions and structure
+* Assisted in data cleaning and preprocessing to ensure data quality and consistency
+* Conducted Exploratory Data Analysis (EDA) to uncover patterns, relationships, and key insights
+* Implemented and optimized machine learning models, including k-Nearest Neighbors (kNN)
+* Performed model evaluation and comparative analysis across different approaches
+* Generated visualizations to interpret high-dimensional data and support findings
+* Synthesized results into clear insights and conclusions to guide model selection and improvements
